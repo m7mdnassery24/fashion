@@ -5,12 +5,18 @@
 }
 body{
 
-
+width: 100%;
 position: relative;
 
 flex-wrap: wrap;
 perspective: 2000px;
 
+}
+
+@media(max-width:480px){
+  body{
+    width: 300px;
+  }
 }
 .header{
     width: 100%;
@@ -19,6 +25,8 @@ perspective: 2000px;
   
     position: relative;
 }
+
+
     
 .fst-head{
    
@@ -765,6 +773,9 @@ margin-left: 105px;
   font-size: 19.5;
   cursor: pointer;
 }
+
+
+
 
 .iconics2{
   position: absolute;
